@@ -1,0 +1,52 @@
+# Byte-compiled / optimised
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Output / results — don't ever commit data
+results/
+output/
+*.vcf
+*.vcf.gz
+*.tbi
+*.parquet
+*.csv
+*.xlsx
+*.png
+*.pdf
+
+# Logs
+*.log
+logs/
+
+# Conda / pip metadata
+conda-meta/
+pip-log.txt
+
+# OS-specific cruft
+.DS_Store
+Thumbs.db
+desktop.ini
